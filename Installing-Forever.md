@@ -1,11 +1,11 @@
 **Hey, welcome to the Forever install page! This page has instructions on how to install forever on your Raspberry Pi.**
   
 ***
-The first command you want to run is: `cd`.  
+The first command you want to run is: `cd` 
 
 *This command returns you to your home directory.*
 ***
-The second command you want to run is: `sudo npm install forever -g`.
+The second command you want to run is: `sudo npm install forever -g`
 
 *This command starts the installation process. This can take 5-10 minutes. If it takes longer, just leave it.*
 ***
