@@ -1,5 +1,7 @@
-**Hey, welcome to the Forever install page! This page has instructions on how to install forever on your Raspberry Pi.**
-  
+## Hey, welcome to the Forever install page! ##
+*This page has instructions on how to install forever on your Raspberry Pi.*
+
+***Only install this if you are installing the HAP-NodeJS server***
 ***
 The first command you want to run is: `cd` 
 
@@ -14,4 +16,4 @@ That should complete the installation! Now, you can use the forever command wher
 
 `sudo forever start Core.js`
 ***
-Learn more about *forever* [here](https://www.npmjs.com/package/forever)
+Learn more about *forever* [here](https://www.npmjs.com/package/forever).
