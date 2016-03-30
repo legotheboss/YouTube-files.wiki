@@ -1,5 +1,5 @@
-## Hey, welcome to the Forever install page! ##
-*This page has instructions on how to start HAP-NodeJS on boot, on your CHIP!*
+## Hey, welcome to the HAP-NodeJS boot tutorial page! ##
+*This page has instructions on how to start HAP-NodeJS during boot, on your CHIP!*
 
 _Ensure your HAP-NodeJS directory is /home/chip/HAP-NodeJS... If you used my video to install, you should be fine._
 
