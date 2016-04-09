@@ -10,7 +10,7 @@ The first command you want to run is: `cd ~`
 ***
 The second command you want to run is: `sudo npm install forever -g`
 
-*This command starts the installation process. This can take 5-10 minutes. If it takes longer, reboot your CHIP*
+*This command starts the installation process. This can take 5-10 minutes. If it takes longer, reboot your Raspberry Pi*
 ***
 The third command you want to run is: `sudo nano /etc/rc.local`
 
