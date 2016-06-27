@@ -1,5 +1,5 @@
 ## Hey, welcome to the second Garage Door Accessory tutorial! ##
-*This page has instructions on how to add a second Garage Door file. The second file is sensorless*
+*This page has instructions on how to add a second Garage Door file. The second garage file is sensorless*
 
 ***This only works if you have followed my existing tutorial after 06/26/2016.***
 ***
