@@ -8,11 +8,32 @@ _Only compatible with DHT11, DHT22, and AM2302_
 
 **Ensure your sensor is wired up already. Power and Ground are straightforward, connect the sensor's data pin to Raspberry Pi Pin 7 (physical, not BCM).**
 ***
-The first command you want to run is: `cd /home/pi/HAP-NodeJS/accessories` 
+The first command you want to run is: `cd /home/pi/HAP-NodeJS/` 
+
+*This command takes you to HAP-NodeJS folder.* 
+***
+Run these commands: 
+
+    sudo wget http://www.airspayce.com/mikem/bcm2835/bcm2835-1.50.tar.gz 
+    tar zxvf bcm2835-1.50.tar.gz
+    cd bcm2835-1.xx
+    ./configure
+    make
+    sudo make check
+    sudo make install
+    cd ..
+    sudo rm -rf bcm2835*
+    sudo npm install node-gyp -g
+    sudo npm install nan
+    sudo npm install node-dash-button
+
+*These commands install all the prerequisites for the DHT-sensor linkup to HAP-NodeJS* 
+***
+The next command you want to run is: `cd /home/pi/HAP-NodeJS/accessories` 
 
 *This command returns you to HAP-NodeJS accessories folder.* 
 ***
-The second command you want to run is: `sudo wget https://goo.gl/O3rxoK -O DHT_accessory.js`
+The next command you want to run is: `sudo wget https://goo.gl/O3rxoK -O DHT_accessory.js`
 
 *This command downloads the DHT Accessory file so that you can have the sensor work with HomeKit*
 ***
