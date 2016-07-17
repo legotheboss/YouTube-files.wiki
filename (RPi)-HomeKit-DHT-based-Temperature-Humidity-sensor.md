@@ -1,0 +1,30 @@
+## Hey, welcome to the DHT-based Temperature/Humidity Sensor tutorial! ##
+*This page has instructions on how to add a DHT Temperature Sensor to HomeKit.*
+
+***This only works if you already have installed HAP-NodeJS. Also ensure that HAP-NodeJS isn't working when you are falling through this tutorial.***
+
+_Only compatible with DHT11, DHT22, and AM2302_
+
+
+**Ensure your sensor is wired up already. Power and Ground are straightforward, connect the sensor's data pin to Raspberry Pi Pin 7 (physical, not BCM).**
+***
+The first command you want to run is: `cd /home/pi/HAP-NodeJS/accessories` 
+
+*This command returns you to HAP-NodeJS accessories folder.* 
+***
+The second command you want to run is: `sudo wget https://goo.gl/O3rxoK -O DHT_accessory.js`
+
+*This command downloads the DHT Accessory file so that you can have the sensor work with HomeKit*
+***
+Next you want to run this command: `sudo nano DHT_accessory.js`
+
+*This will open nano so that you can edit the DHT_accessory.js file.*
+***
+Next you want to scroll down to change the first 4 lines to suit your configuration.
+
+
+*These lines are straightforward. You can change the HomeKit name, UUID, pin, and sensor type. The comments after each line help you customize the file.*
+***
+
+
+Exit Nano once you are done customizing. You are done with adding your DHT-based sensor to HomeKit! Hope that helps and have fun with your new DIY HomeKit sensor!
