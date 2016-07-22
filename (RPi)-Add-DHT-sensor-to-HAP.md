@@ -15,7 +15,7 @@ The first command you want to run is: `cd /home/pi/HAP-NodeJS/`
 Run these commands: 
 
     sudo wget http://www.airspayce.com/mikem/bcm2835/bcm2835-1.50.tar.gz 
-    tar zxvf bcm2835-1.50.tar.gz
+    sudo tar zxvf bcm2835-1.50.tar.gz
     cd bcm2835-1.50
     ./configure
     make
