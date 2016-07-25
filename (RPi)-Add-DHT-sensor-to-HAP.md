@@ -25,7 +25,7 @@ Run these commands:
     sudo rm -rf bcm2835*
     sudo npm install node-gyp -g
     sudo npm install nan
-    sudo npm install node-dash-button
+    sudo npm install node-dht-sensor
 
 *These commands install all the prerequisites for the DHT-sensor linkup to HAP-NodeJS* 
 ***
