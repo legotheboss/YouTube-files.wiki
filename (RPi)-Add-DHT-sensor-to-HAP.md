@@ -25,7 +25,7 @@ Run these commands:
     sudo rm -rf bcm2835*
     sudo npm install node-gyp -g
     sudo npm install nan
-    sudo npm install node-dht-sensor
+    sudo npm install node-dht-sensor --unsafe-perm
 
 *These commands install all the prerequisites for the DHT-sensor linkup to HAP-NodeJS* 
 ***
