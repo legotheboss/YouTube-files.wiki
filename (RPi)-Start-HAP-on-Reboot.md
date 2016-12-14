@@ -20,7 +20,7 @@ Now, you want to add code before the "exit 0" line. Add this line before "exit 0
 
 `sudo forever start /home/pi/HAP-NodeJS/BridgedCore.js`
 
-_Be sure to change BridgedCore.js to Core.js if you are using Core.js. If you don't know what Core.js is, you can ignore this step._
+_Be sure to change BridgedCore.js to CameraCore.js/Core.js if you are using Core.js or CameraCore.js._
 *This tells the Raspberry Pi to start HAP-NodeJS at startup*
 ***
 Save and exit the **rc.local** file once you are done. Then, reboot your Pi and HAP-NodeJS should automatically start!
