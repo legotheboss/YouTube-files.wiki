@@ -1,7 +1,9 @@
 ## Hey, welcome to the HAP-NodeJS boot tutorial page! ##
-*This page has instructions on how to start HAP-NodeJS during boot, on your Raspberry Pi!*
+**This page has instructions on how to start HAP-NodeJS during boot, on your Raspberry Pi!**
 
-_Ensure your HAP-NodeJS directory is /home/pi/HAP-NodeJS... If you used my video to install, you should be fine._
+### *Ensure you have setup the 'Wait for Boot' process. If you haven't, follow the steps in this link [here](https://github.com/legotheboss/YouTube-files/wiki/(RPi)-Wait-For-Network-at-Boot).*
+
+###_Also, ensure your HAP-NodeJS directory is /home/pi/HAP-NodeJS. If you used my video to install, you should be fine._
 
 ***
 The first command you want to run is: `cd ~` 
