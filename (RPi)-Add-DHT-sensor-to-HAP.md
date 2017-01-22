@@ -45,6 +45,8 @@ Next you want to scroll down to change the first 4 lines to suit your configurat
 
 
 *These lines are straightforward. You can change the HomeKit name, UUID, pin, and sensor type. The comments after each line help you customize the file.*
+
+_Use this link to convert physical pin number to the BCM pin number: https://pinout.xyz/pinout/_
 ***
 
 
