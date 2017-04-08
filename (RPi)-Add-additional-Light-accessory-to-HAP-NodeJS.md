@@ -8,7 +8,7 @@ The first command you want to run is: `cd /home/pi/HAP-NodeJS/accessories`
 ***
 The second command you want to run is: `sudo wget https://goo.gl/Zgjpwx -O Light2_accessory.js`
 
-*This command downloads a second Light Accessory file so that you can have a second light accessory. Change Light2 to Light3, Light4, etc. if you are doing this for a 3rd, 4th, etc setup. *
+*This command downloads a second Light Accessory file so that you can have a second light accessory. Change Light2 to Light3, Light4, etc. if you are doing this for a 3rd, 4th, etc setup.*
 ***
 Next you want to run this command: `sudo nano Light2_accessory.js`
 
