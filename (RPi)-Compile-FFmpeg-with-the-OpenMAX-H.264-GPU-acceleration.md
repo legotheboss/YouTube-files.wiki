@@ -12,7 +12,7 @@ The first command you want to run is: `cd /home/pi/`
 ***
 Run these commands: 
 
-    
+    sudo apt-get install libomxil-bellagio-dev -y
     git clone https://github.com/FFmpeg/FFmpeg.git
     cd FFmpeg
     sudo ./configure --arch=armel --target-os=linux --enable-gpl --enable-omx --enable-omx-rpi --enable-nonfree
