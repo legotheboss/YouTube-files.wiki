@@ -32,5 +32,6 @@ The next command you want to run is: `sudo make install`
 ***
 
 
+Reboot your Pi for the code to initialize fully. After this, congrats!
 
 You have now successfully installed FFmpeg, with the hardware H.264 encoder plugin, on your Raspberry Pi! Enjoy!
